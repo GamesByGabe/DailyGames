@@ -4,7 +4,7 @@ A collection of daily browser games built by Gabriel Alavrado. Temp-It is curren
 
 ## Games
 
-### [https://gamesbygabe.github.io/DailyGames/pages/temp-it.html](Temp-It)
+### [Temp-It](https://gamesbygabe.github.io/DailyGames/pages/temp-it.html)
 Guess today's hidden 5-letter word in 6 attempts.
 
 ![Temp-It gameplay preview](assets/readme-demos/temp-it-demo.gif)
