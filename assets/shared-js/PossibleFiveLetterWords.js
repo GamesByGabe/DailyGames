@@ -1,4 +1,4 @@
-export const POSSIBLEWORDS = [
+export const POSSIBLE_FIVE_LETTER_WORDS = [
   "exult",
   "ulcer",
   "visit",

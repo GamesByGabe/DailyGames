@@ -52,67 +52,69 @@ body {
   display: flex;
   align-items: center;
   justify-content: center;
+
+  #tutorial-button {
+    color: inherit;
+    font-size: inherit;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    margin: 0;
+    padding: 0;
+    border: none;
+    aspect-ratio: 1 / 1;
+    height: 100%;
+  }
+  #timer {
+    color: inherit;
+    font-size: inherit;
+
+    background: transparent;
+
+    margin-left: 5vw;
+    padding: 0;
+    border: none;
+    width: 30vw;
+    height: 100%;
+  }
+  #game-title {
+    color: inherit;
+    font-size: inherit;
+    font-weight: bold;
+
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    width: 35vw;
+    margin-left: auto;
+    padding-right: 1vw;
+
+    text-align: end;
+  }
+  #menu-button {
+    color: inherit;
+    font-size: inherit;
+
+    background: transparent;
+
+    cursor: pointer;
+
+    margin: 0;
+    padding: 0;
+    border: none;
+    aspect-ratio: 1 / 1;
+    height: 100%;
+  }
 }
-.banner-info {
-  color: inherit;
-  font-size: inherit;
 
-  background: transparent;
-
-  cursor: pointer;
-
-  margin: 0;
-  padding: 0;
-  border: none;
-  aspect-ratio: 1 / 1;
-  height: 100%;
-}
-.banner-timer {
-  color: inherit;
-  font-size: inherit;
-
-  background: transparent;
-
-  margin-left: 5vw;
-  padding: 0;
-  border: none;
-  width: 30vw;
-  height: 100%;
-}
-.banner-title {
-  color: inherit;
-  font-size: inherit;
-  font-weight: bold;
-
-  margin: 0;
-  padding: 0;
-  height: 100%;
-  width: 35vw;
-  margin-left: auto;
-  padding-right: 1vw;
-
-  text-align: end;
-}
-.banner-menu {
-  color: inherit;
-  font-size: inherit;
-
-  background: transparent;
-
-  cursor: pointer;
-
-  margin: 0;
-  padding: 0;
-  border: none;
-  aspect-ratio: 1 / 1;
-  height: 100%;
-}
-
-/* Info Box */
-#info-box.collapsed {
+/* Tutorial */
+#tutorial-container.collapsed {
   display: none;
 }
-#info-box {
+
+#tutorial-container {
   color: inherit;
   font-size: var(--M_Font);
 
@@ -135,52 +137,55 @@ body {
   top: 56%; /* Shows the #banner */
   left: 50%;
   transform: translate(-50%, -50%);
-}
-#close-button{
-  color: var(--RichBlack);
-  font-weight: bold;
-  font-size: var(--M_Font);
 
-  position: absolute;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  top: 0;
-  right: 0;
+  #tutorial-close-button{
+    color: var(--RichBlack);
+    font-weight: bold;
+    font-size: var(--M_Font);
 
-  background-color: white;
+    position: absolute;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    top: 0;
+    right: 0;
 
-  margin: var(--S_Margin);
-  width: 3vh;
-  height: 3vh;
+    background-color: white;
 
-  border: 2px solid black;  
-}
-.info-header {
-  color: inherit;
-  font-size: var(--L_Font);
+    margin: var(--S_Margin);
+    width: 3vh;
+    height: 3vh;
 
-  margin: 0 0 var(--M_Margin) 0;
+    border: 2px solid black;  
+  }
 
-  align-self: flex-start
-}
-.info-rules{
-  margin: 0 0 var(--XXL_Margin) 0;
-  padding-left: 3vh;
-}
-.demo-container {
-  margin: 0;
-  padding: 0;
-  width: 99vw;
-  height: 99%;
-}
-@media screen and (min-width: 1024px) {
-  .demo-container {
-    width: 50vh; /* Smaller width for desktop */
+  h2 {
+    color: inherit;
+    font-size: var(--L_Font);
+    
+    margin: 0 0 var(--M_Margin) 0;
+
+    align-self: flex-start
+  }
+
+  #tutorial-rules{
+    margin: 0 0 var(--XXL_Margin) 0;
+    padding-left: 3vh;
+  }
+
+  #tutorial-demo {
+    margin: 0;
+    padding: 0;
+    width: 99vw;
+    height: 99%;
+  }
+
+  @media screen and (min-width: 1024px) {
+    #tutorial-demo {
+      width: 50vh; /* Smaller width for desktop */
+    }
   }
 }
-
-
 
 /* Game message box */
 #message-box {

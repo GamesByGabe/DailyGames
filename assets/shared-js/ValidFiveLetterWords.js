@@ -1,4 +1,4 @@
-export const VALIDWORDS = [
+export const VALID_FIVE_LETTER_WORDS = [
     "which",
     "there",
     "their",

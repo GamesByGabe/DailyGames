@@ -121,10 +121,10 @@ button:active { transform: scale(0.95);}
 
 button.guess  { background-color: var(--SoftBlack); }
 
-.info-keyboard{
+.tutorial-keyboard{
   margin-top: var(--L_Margin);
 }
-.info-color {
+.tutorial-color {
 
   margin-right: var(--M_Margin);
   padding: 0;
@@ -136,31 +136,26 @@ button.guess  { background-color: var(--SoftBlack); }
   display: inline-block;
   vertical-align: middle;
 }
-.info-color-list {
+.tutorial-color-list {
   margin: var(--L_Margin) 0 0 0;
   list-style: none;
   padding-left: 1vh;
 }
-.active-demo {
+.tutorial-active-cell {
   border: 0.05em solid white;
   box-shadow: 0 0 0.1em white;
 }
-.info-keyboard-row {
+.tutorial-keyboard-row {
   display: flex;
   justify-content: center;
 }
 
-
-
-
-
-/* Temp-It Info Box */
-
-.info-color.chosen { background-color: var(--TempChosen); }
-.info-color.hot    { background-color: var(--TempHot); }
-.info-color.warm   { background-color: var(--TempWarm); }
-.info-color.cool   { background-color: var(--TempCool); }
-.info-color.cold   { background-color: var(--TempCold); }
+/* Temp-It tutorial Box */
+.tutorial-color.chosen { background-color: var(--TempChosen); }
+.tutorial-color.hot    { background-color: var(--TempHot); }
+.tutorial-color.warm   { background-color: var(--TempWarm); }
+.tutorial-color.cool   { background-color: var(--TempCool); }
+.tutorial-color.cold   { background-color: var(--TempCold); }
 
 /* Grid */
 .cell.chosen { background-color: var(--TempChosen)}
